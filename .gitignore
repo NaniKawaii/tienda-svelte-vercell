@@ -1,0 +1,22 @@
+# node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# svelte
+frontend/.svelte-kit/
+frontend/build/
+frontend/.vercel/
+
+# backend db
+backend/data.sqlite
+
+# env
+.env
+frontend/.env
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
